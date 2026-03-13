@@ -1,0 +1,47 @@
+.home-page {
+  padding: 4rem 2.25rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.lead,
+.form-copy,
+.status-text,
+.detail-grid p {
+  color: var(--text-soft);
+}
+
+.lead {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: 1.08rem;
+}
+
+.detail-card {
+  max-width: 720px;
+}
+
+.detail-grid {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.status-text {
+  padding: 1rem 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    padding: 1.4rem;
+  }
+}

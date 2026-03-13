@@ -1,0 +1,41 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.page-shell {
+  padding-top: 28px;
+}
+
+.page-card {
+  background: rgba(249, 245, 239, 0.95);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+}
+
+.page-card--wide {
+  padding: 1.5rem;
+}
+
+.auth-layout {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    width: min(100% - 20px, 1100px);
+    padding-top: 16px;
+  }
+
+  .page-card {
+    padding: 1.4rem;
+  }
+}
